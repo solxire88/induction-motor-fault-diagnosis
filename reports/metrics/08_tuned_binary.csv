@@ -1,0 +1,6 @@
+model,task,best_cv_f1,best_params,search_type,tune_time_s,f1_macro_baseline,f1_macro_tuned,f1_delta,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,kappa,mcc,roc_auc
+LinearSVM,binary,1.0,"{""C"": 0.1}",grid,0.9,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ExtraTrees,binary,1.0,"{""n_estimators"": 400, ""min_samples_split"": 2, ""max_features"": 0.5, ""max_depth"": null}",randomized,38.51,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9999999999999999
+HistGB,binary,0.999721522158009,"{""min_samples_leaf"": 20, ""max_leaf_nodes"": 31, ""max_iter"": 200, ""learning_rate"": 0.05}",randomized,32.71,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+LogReg,binary,1.0,"{""C"": 0.1, ""penalty"": ""l2"", ""solver"": ""lbfgs""}",grid,0.71,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+RandomForest,binary,0.9997202609014488,"{""n_estimators"": 200, ""min_samples_split"": 2, ""max_features"": ""sqrt"", ""max_depth"": null}",randomized,195.6,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

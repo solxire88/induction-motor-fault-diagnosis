@@ -1,0 +1,33 @@
+# Data and models — large binaries, kept out of git
+data/raw/*.parquet
+data/raw/_legacy/*
+data/interim/*.parquet
+data/processed/*.parquet
+data/features/*.parquet
+data/features/splits/*.npy
+data/features/splits/*.joblib
+!**/.gitkeep
+
+models/**/*.joblib
+!models/**/.gitkeep
+
+# Reports — figures regenerable from notebooks
+reports/figures/**/*.png
+reports/figures/**/*.svg
+!reports/figures/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+.qodo/

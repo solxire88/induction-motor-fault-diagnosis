@@ -1,0 +1,15 @@
+{
+  "binary": {
+    "tuned_best_model": "LinearSVM",
+    "tuned_best_f1_macro": 1.0,
+    "tuned_best_cv_f1": 1.0
+  },
+  "multiclass": {
+    "tuned_best_model": "RandomForest",
+    "tuned_best_f1_macro": 0.771555976983656,
+    "tuned_best_cv_f1": 0.7306418853330493,
+    "f1_lift_vs_baseline": 0.0
+  },
+  "n_models_tuned": 10,
+  "cv_strategy": "GroupKFold(n_splits=5) on (source_file, experiment)"
+}

@@ -1,0 +1,4 @@
+metric,value
+detected_peak_hz_band_40_100,46.0
+selected_line_freq_hz,50.0
+config_line_freq_hz,60.0

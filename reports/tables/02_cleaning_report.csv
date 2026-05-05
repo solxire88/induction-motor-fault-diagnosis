@@ -1,0 +1,7 @@
+metric,value
+rows,53760000.0
+duplicate_rows_total,0.0
+duplicate_source_file_time,0.0
+files_non_monotonic,0.0
+outlier_rate_overall,0.002007
+memory_mb_after,1589.4

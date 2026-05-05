@@ -1,0 +1,43 @@
+{
+  "final_model": "RandomForest",
+  "final_status": "baseline",
+  "final_metrics_test": {
+    "accuracy": 0.7843822843822844,
+    "balanced_accuracy": 0.798611111111111,
+    "precision_macro": 0.8126130848547333,
+    "recall_macro": 0.798611111111111,
+    "f1_macro": 0.771555976983656,
+    "kappa": 0.7534555519486067,
+    "mcc": 0.7621784233528291,
+    "roc_auc": 0.9730937216250141
+  },
+  "refit_pipeline_metrics_test": {
+    "accuracy": 0.7843822843822844,
+    "balanced_accuracy": 0.798611111111111,
+    "precision_macro": 0.8126130848547333,
+    "recall_macro": 0.798611111111111,
+    "f1_macro": 0.771555976983656,
+    "kappa": 0.7534555519486067,
+    "mcc": 0.7621784233528291,
+    "roc_auc": 0.9730937216250141
+  },
+  "n_features": 117,
+  "n_classes": 8,
+  "class_names": [
+    "B_R",
+    "F_B",
+    "H_H",
+    "K_A",
+    "R_M",
+    "R_U",
+    "S_W",
+    "V_U"
+  ],
+  "n_train": 10098,
+  "n_test": 2574,
+  "pipeline_steps": [
+    "variance",
+    "scaler",
+    "classifier"
+  ]
+}

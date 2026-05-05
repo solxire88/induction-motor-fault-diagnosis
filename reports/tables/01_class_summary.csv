@@ -1,0 +1,9 @@
+fault_code,label,count,pct
+B_R,Broken_Rotor_Bar,6720000,12.5
+F_B,Faulty_Bearing,6720000,12.5
+H_H,Healthy,6720000,12.5
+K_A,Keyway_Misalignment,6720000,12.5
+R_M,Rotor_Mass_Unbalance,6720000,12.5
+R_U,Rotor_Unbalance,6720000,12.5
+S_W,Shaft_Wobble,6720000,12.5
+V_U,Voltage_Unbalance,6720000,12.5

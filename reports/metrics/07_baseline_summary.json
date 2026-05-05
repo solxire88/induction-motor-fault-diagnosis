@@ -1,0 +1,18 @@
+{
+  "binary": {
+    "best_model": "LogReg",
+    "best_f1_macro": 1.0,
+    "best_accuracy": 1.0,
+    "best_roc_auc": 1.0
+  },
+  "multiclass": {
+    "best_model": "RandomForest",
+    "best_f1_macro": 0.771555976983656,
+    "best_accuracy": 0.7843822843822844,
+    "best_balanced_accuracy": 0.798611111111111
+  },
+  "n_models": 11,
+  "n_features": 117,
+  "n_train": 10098,
+  "n_test": 2574
+}

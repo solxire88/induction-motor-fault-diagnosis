@@ -1,0 +1,120 @@
+feature,sensor,description
+acc1_mean,Accelerometer 1 (m/s^2),arithmetic mean
+acc1_std,Accelerometer 1 (m/s^2),sample standard deviation
+acc1_var,Accelerometer 1 (m/s^2),sample variance
+acc1_min,Accelerometer 1 (m/s^2),minimum value
+acc1_max,Accelerometer 1 (m/s^2),maximum value
+acc1_ptp,Accelerometer 1 (m/s^2),peak-to-peak (max - min)
+acc1_rms,Accelerometer 1 (m/s^2),root mean square = sqrt(mean(x^2))
+acc1_skew,Accelerometer 1 (m/s^2),Fisher skewness
+acc1_kurt,Accelerometer 1 (m/s^2),Fisher kurtosis (excess)
+acc1_crest,Accelerometer 1 (m/s^2),crest factor = peak / rms
+acc1_shape,Accelerometer 1 (m/s^2),shape factor = rms / mean(|x|)
+acc1_impulse,Accelerometer 1 (m/s^2),impulse factor = peak / mean(|x|)
+acc1_margin,Accelerometer 1 (m/s^2),margin factor = peak / mean(sqrt(|x|))^2
+acc1_zcr,Accelerometer 1 (m/s^2),zero-crossing rate per sample
+acc1_spec_centroid,Accelerometer 1 (m/s^2),spectral centroid (mean freq weighted by power)
+acc1_spec_spread,Accelerometer 1 (m/s^2),spectral spread (sqrt of weighted variance around centroid)
+acc1_spec_skew,Accelerometer 1 (m/s^2),spectral skewness (3rd standardized moment)
+acc1_spec_kurt,Accelerometer 1 (m/s^2),spectral kurtosis (4th standardized moment)
+acc1_spec_entropy,Accelerometer 1 (m/s^2),Shannon entropy of normalized PSD
+acc1_dom_freq,Accelerometer 1 (m/s^2),frequency of maximum FFT magnitude
+acc1_dom_mag,Accelerometer 1 (m/s^2),magnitude at the dominant frequency
+acc1_band_0_500_energy,Accelerometer 1 (m/s^2),FFT power in 0–500 Hz
+acc1_band_500_2000_energy,Accelerometer 1 (m/s^2),FFT power in 500–2000 Hz
+acc1_band_2000_10000_energy,Accelerometer 1 (m/s^2),FFT power in 2–10 kHz
+acc1_band_10000_21000_energy,Accelerometer 1 (m/s^2),FFT power in 10–21 kHz (≤ Nyquist)
+acc1_env_mean,Accelerometer 1 (m/s^2),mean of Hilbert-envelope amplitude
+acc1_env_std,Accelerometer 1 (m/s^2),std of Hilbert-envelope amplitude
+acc1_env_kurt,Accelerometer 1 (m/s^2),kurtosis of envelope
+acc1_env_dom_freq,Accelerometer 1 (m/s^2),dominant freq of envelope spectrum (0–500 Hz)
+acc2_mean,Accelerometer 2 (m/s^2),arithmetic mean
+acc2_std,Accelerometer 2 (m/s^2),sample standard deviation
+acc2_var,Accelerometer 2 (m/s^2),sample variance
+acc2_min,Accelerometer 2 (m/s^2),minimum value
+acc2_max,Accelerometer 2 (m/s^2),maximum value
+acc2_ptp,Accelerometer 2 (m/s^2),peak-to-peak (max - min)
+acc2_rms,Accelerometer 2 (m/s^2),root mean square = sqrt(mean(x^2))
+acc2_skew,Accelerometer 2 (m/s^2),Fisher skewness
+acc2_kurt,Accelerometer 2 (m/s^2),Fisher kurtosis (excess)
+acc2_crest,Accelerometer 2 (m/s^2),crest factor = peak / rms
+acc2_shape,Accelerometer 2 (m/s^2),shape factor = rms / mean(|x|)
+acc2_impulse,Accelerometer 2 (m/s^2),impulse factor = peak / mean(|x|)
+acc2_margin,Accelerometer 2 (m/s^2),margin factor = peak / mean(sqrt(|x|))^2
+acc2_zcr,Accelerometer 2 (m/s^2),zero-crossing rate per sample
+acc2_spec_centroid,Accelerometer 2 (m/s^2),spectral centroid (mean freq weighted by power)
+acc2_spec_spread,Accelerometer 2 (m/s^2),spectral spread (sqrt of weighted variance around centroid)
+acc2_spec_skew,Accelerometer 2 (m/s^2),spectral skewness (3rd standardized moment)
+acc2_spec_kurt,Accelerometer 2 (m/s^2),spectral kurtosis (4th standardized moment)
+acc2_spec_entropy,Accelerometer 2 (m/s^2),Shannon entropy of normalized PSD
+acc2_dom_freq,Accelerometer 2 (m/s^2),frequency of maximum FFT magnitude
+acc2_dom_mag,Accelerometer 2 (m/s^2),magnitude at the dominant frequency
+acc2_band_0_500_energy,Accelerometer 2 (m/s^2),FFT power in 0–500 Hz
+acc2_band_500_2000_energy,Accelerometer 2 (m/s^2),FFT power in 500–2000 Hz
+acc2_band_2000_10000_energy,Accelerometer 2 (m/s^2),FFT power in 2–10 kHz
+acc2_band_10000_21000_energy,Accelerometer 2 (m/s^2),FFT power in 10–21 kHz (≤ Nyquist)
+acc2_env_mean,Accelerometer 2 (m/s^2),mean of Hilbert-envelope amplitude
+acc2_env_std,Accelerometer 2 (m/s^2),std of Hilbert-envelope amplitude
+acc2_env_kurt,Accelerometer 2 (m/s^2),kurtosis of envelope
+acc2_env_dom_freq,Accelerometer 2 (m/s^2),dominant freq of envelope spectrum (0–500 Hz)
+acc3_mean,Accelerometer 3 (m/s^2),arithmetic mean
+acc3_std,Accelerometer 3 (m/s^2),sample standard deviation
+acc3_var,Accelerometer 3 (m/s^2),sample variance
+acc3_min,Accelerometer 3 (m/s^2),minimum value
+acc3_max,Accelerometer 3 (m/s^2),maximum value
+acc3_ptp,Accelerometer 3 (m/s^2),peak-to-peak (max - min)
+acc3_rms,Accelerometer 3 (m/s^2),root mean square = sqrt(mean(x^2))
+acc3_skew,Accelerometer 3 (m/s^2),Fisher skewness
+acc3_kurt,Accelerometer 3 (m/s^2),Fisher kurtosis (excess)
+acc3_crest,Accelerometer 3 (m/s^2),crest factor = peak / rms
+acc3_shape,Accelerometer 3 (m/s^2),shape factor = rms / mean(|x|)
+acc3_impulse,Accelerometer 3 (m/s^2),impulse factor = peak / mean(|x|)
+acc3_margin,Accelerometer 3 (m/s^2),margin factor = peak / mean(sqrt(|x|))^2
+acc3_zcr,Accelerometer 3 (m/s^2),zero-crossing rate per sample
+acc3_spec_centroid,Accelerometer 3 (m/s^2),spectral centroid (mean freq weighted by power)
+acc3_spec_spread,Accelerometer 3 (m/s^2),spectral spread (sqrt of weighted variance around centroid)
+acc3_spec_skew,Accelerometer 3 (m/s^2),spectral skewness (3rd standardized moment)
+acc3_spec_kurt,Accelerometer 3 (m/s^2),spectral kurtosis (4th standardized moment)
+acc3_spec_entropy,Accelerometer 3 (m/s^2),Shannon entropy of normalized PSD
+acc3_dom_freq,Accelerometer 3 (m/s^2),frequency of maximum FFT magnitude
+acc3_dom_mag,Accelerometer 3 (m/s^2),magnitude at the dominant frequency
+acc3_band_0_500_energy,Accelerometer 3 (m/s^2),FFT power in 0–500 Hz
+acc3_band_500_2000_energy,Accelerometer 3 (m/s^2),FFT power in 500–2000 Hz
+acc3_band_2000_10000_energy,Accelerometer 3 (m/s^2),FFT power in 2–10 kHz
+acc3_band_10000_21000_energy,Accelerometer 3 (m/s^2),FFT power in 10–21 kHz (≤ Nyquist)
+acc3_env_mean,Accelerometer 3 (m/s^2),mean of Hilbert-envelope amplitude
+acc3_env_std,Accelerometer 3 (m/s^2),std of Hilbert-envelope amplitude
+acc3_env_kurt,Accelerometer 3 (m/s^2),kurtosis of envelope
+acc3_env_dom_freq,Accelerometer 3 (m/s^2),dominant freq of envelope spectrum (0–500 Hz)
+mic_mean,Microphone (V),arithmetic mean
+mic_std,Microphone (V),sample standard deviation
+mic_var,Microphone (V),sample variance
+mic_min,Microphone (V),minimum value
+mic_max,Microphone (V),maximum value
+mic_ptp,Microphone (V),peak-to-peak (max - min)
+mic_rms,Microphone (V),root mean square = sqrt(mean(x^2))
+mic_skew,Microphone (V),Fisher skewness
+mic_kurt,Microphone (V),Fisher kurtosis (excess)
+mic_crest,Microphone (V),crest factor = peak / rms
+mic_shape,Microphone (V),shape factor = rms / mean(|x|)
+mic_impulse,Microphone (V),impulse factor = peak / mean(|x|)
+mic_margin,Microphone (V),margin factor = peak / mean(sqrt(|x|))^2
+mic_zcr,Microphone (V),zero-crossing rate per sample
+mic_spec_centroid,Microphone (V),spectral centroid (mean freq weighted by power)
+mic_spec_spread,Microphone (V),spectral spread (sqrt of weighted variance around centroid)
+mic_spec_skew,Microphone (V),spectral skewness (3rd standardized moment)
+mic_spec_kurt,Microphone (V),spectral kurtosis (4th standardized moment)
+mic_spec_entropy,Microphone (V),Shannon entropy of normalized PSD
+mic_dom_freq,Microphone (V),frequency of maximum FFT magnitude
+mic_dom_mag,Microphone (V),magnitude at the dominant frequency
+mic_band_0_500_energy,Microphone (V),FFT power in 0–500 Hz
+mic_band_500_2000_energy,Microphone (V),FFT power in 500–2000 Hz
+mic_band_2000_10000_energy,Microphone (V),FFT power in 2–10 kHz
+mic_band_10000_21000_energy,Microphone (V),FFT power in 10–21 kHz (≤ Nyquist)
+mic_env_mean,Microphone (V),mean of Hilbert-envelope amplitude
+mic_env_std,Microphone (V),std of Hilbert-envelope amplitude
+mic_env_kurt,Microphone (V),kurtosis of envelope
+mic_env_dom_freq,Microphone (V),dominant freq of envelope spectrum (0–500 Hz)
+temp_mean,Temperature,mean temperature in window
+temp_std,Temperature,std of temperature in window
+temp_slope,Temperature,linear slope of temperature vs time within window
