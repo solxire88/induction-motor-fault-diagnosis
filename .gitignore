@@ -11,10 +11,6 @@ data/features/splits/*.joblib
 models/**/*.joblib
 !models/**/.gitkeep
 
-# Reports — figures regenerable from notebooks
-reports/figures/**/*.png
-reports/figures/**/*.svg
-!reports/figures/**/.gitkeep
 
 # Python
 __pycache__/
