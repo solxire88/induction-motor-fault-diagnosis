@@ -17,6 +17,7 @@ from sklearn.naive_bayes import GaussianNB
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.svm import LinearSVC, SVC
 from sklearn.tree import DecisionTreeClassifier
+from xgboost import XGBClassifier
 
 from . import config
 
@@ -40,6 +41,16 @@ def make_model_zoo() -> Dict[str, Callable[[], object]]:
         "GradientBoosting": lambda: GradientBoostingClassifier(random_state=rs),
         "HistGB": lambda: HistGradientBoostingClassifier(random_state=rs),
         "AdaBoost": lambda: AdaBoostClassifier(random_state=rs),
+        "XGBoost": lambda: XGBClassifier(
+            n_estimators=200,
+            learning_rate=0.1,
+            max_depth=6,
+            tree_method="hist",
+            n_jobs=-1,
+            random_state=rs,
+            eval_metric="mlogloss",
+            verbosity=0,
+        ),
     }
 
 

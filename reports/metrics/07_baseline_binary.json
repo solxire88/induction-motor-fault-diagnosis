@@ -10,8 +10,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":1.0702,
-    "infer_time_s":0.0072
+    "train_time_s":1.0781,
+    "infer_time_s":0.0063
   },
   {
     "model":"LinearSVM",
@@ -24,7 +24,7 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":0.1342,
+    "train_time_s":0.1365,
     "infer_time_s":0.001
   },
   {
@@ -38,8 +38,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":1.8466,
-    "infer_time_s":0.0587
+    "train_time_s":1.8341,
+    "infer_time_s":0.0585
   },
   {
     "model":"RandomForest",
@@ -52,8 +52,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":1.4643,
-    "infer_time_s":0.0442
+    "train_time_s":1.4627,
+    "infer_time_s":0.045
   },
   {
     "model":"ExtraTrees",
@@ -66,8 +66,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":0.3391,
-    "infer_time_s":0.0439
+    "train_time_s":0.3118,
+    "infer_time_s":0.0436
   },
   {
     "model":"HistGB",
@@ -80,8 +80,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":0.5917,
-    "infer_time_s":0.008
+    "train_time_s":1.3713,
+    "infer_time_s":0.0081
   },
   {
     "model":"AdaBoost",
@@ -94,8 +94,8 @@
     "kappa":1.0,
     "mcc":1.0,
     "roc_auc":1.0,
-    "train_time_s":7.9638,
-    "infer_time_s":0.016
+    "train_time_s":7.9514,
+    "infer_time_s":0.0164
   },
   {
     "model":"kNN",
@@ -108,8 +108,22 @@
     "kappa":0.998099693,
     "mcc":0.9981014952,
     "roc_auc":1.0,
-    "train_time_s":0.0045,
-    "infer_time_s":0.3492
+    "train_time_s":0.0046,
+    "infer_time_s":0.3069
+  },
+  {
+    "model":"XGBoost",
+    "task":"binary",
+    "accuracy":0.9996114996,
+    "balanced_accuracy":0.9997804128,
+    "precision_macro":0.9983221477,
+    "recall_macro":0.9997804128,
+    "f1_macro":0.9990498462,
+    "kappa":0.998099693,
+    "mcc":0.9981014952,
+    "roc_auc":1.0,
+    "train_time_s":1.5864,
+    "infer_time_s":0.0022
   },
   {
     "model":"DecisionTree",
@@ -122,7 +136,7 @@
     "kappa":0.9923876446,
     "mcc":0.9923876446,
     "roc_auc":0.9961938223,
-    "train_time_s":0.1651,
+    "train_time_s":0.1769,
     "infer_time_s":0.0004
   },
   {
@@ -136,8 +150,8 @@
     "kappa":0.9923876446,
     "mcc":0.9923876446,
     "roc_auc":0.9961938223,
-    "train_time_s":17.5078,
-    "infer_time_s":0.0023
+    "train_time_s":18.5157,
+    "infer_time_s":0.002
   },
   {
     "model":"GaussianNB",
@@ -150,7 +164,7 @@
     "kappa":0.8471773673,
     "mcc":0.8572469041,
     "roc_auc":0.9992724789,
-    "train_time_s":0.013,
-    "infer_time_s":0.0067
+    "train_time_s":0.0093,
+    "infer_time_s":0.0062
   }
 ]

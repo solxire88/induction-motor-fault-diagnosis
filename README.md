@@ -11,15 +11,26 @@ Synchronized Multi-Sensor Data Collection* — Nature *Scientific Data*, 2025.
 
 | Task | Best model | F1-macro | Accuracy | ROC-AUC | Notes |
 |---|---|---|---|---|---|
-| **Binary** (Healthy vs Faulty) | LogReg / LinearSVM / HistGB / RandomForest / ExtraTrees / RBF-SVM / AdaBoost | **1.000** | 1.000 | 1.000 | Seven baselines tie at perfect on the held-out fold |
+| **Binary** (Healthy vs Faulty) | LogReg / LinearSVM / HistGB / RandomForest / ExtraTrees / RBF-SVM / AdaBoost / XGBoost | **1.000** | 1.000 | 1.000 | Eight baselines tie at perfect on the held-out fold |
 | **Multiclass** (8 fault codes) | **RandomForest** (baseline) | **0.7716** | 0.7844 | 0.9731 (macro-OvR) | Selected as the persisted `final_pipeline.joblib` |
 
-- **Final model**: `models/final/final_pipeline.joblib` = `Pipeline([VarianceThreshold, StandardScaler, RandomForestClassifier])`.
+### Multiclass leaderboard (top 5)
+
+| Rank | Model | Status | F1-macro | Accuracy | Balanced acc. |
+|---|---|---|---|---|---|
+| 1 | **RandomForest** | baseline | 0.7716 | 0.7844 | 0.7986 |
+| 2 | XGBoost | tuned | 0.7651 | 0.7700 | 0.7914 |
+| 3 | XGBoost | baseline | 0.7602 | 0.7661 | 0.7877 |
+| 4 | ExtraTrees | baseline | 0.7511 | 0.7696 | 0.7736 |
+| 5 | HistGB | tuned | 0.7506 | 0.7622 | 0.7850 |
+
+- **Final model**: `models/final/final_pipeline.joblib` = `Pipeline([VarianceThreshold, StandardScaler, RandomForestClassifier(n_estimators=200)])`.
 - **Test fold size**: 2,574 windows from 26 disjoint recording groups.
 - **Train fold size**: 10,098 windows from 102 recording groups.
 - **Group leakage**: blocked via `GroupShuffleSplit` on `(source_file, experiment)` for the outer split and `GroupKFold` for tuning CV.
 - **Class imbalance**: SMOTE infrastructure is wired in but only fires when class ratio > 1.5 (binary task only — multiclass is perfectly balanced).
-- See `reports/tables/09_master_results.csv` for the full 22-row baseline + tuned grid.
+- **Model zoo**: 12 estimators (LogReg, kNN, GaussianNB, LinearSVM, RBF-SVM, DecisionTree, RandomForest, ExtraTrees, GradientBoosting, HistGB, AdaBoost, **XGBoost**).
+- See `reports/tables/09_master_results.csv` for the full baseline + tuned grid.
 
 ## Repo Layout
 
@@ -43,7 +54,7 @@ electronic-model/
 | 04 | `04_signal_segmentation_and_windowing.ipynb` | `motor_windows.parquet` (12,672 windows × 8,400 samples, 50% overlap) |
 | 05 | `05_feature_engineering.ipynb` | `motor_features.parquet` (119 features), feature dictionary |
 | 06 | `06_preprocessing_and_resampling.ipynb` | `data/features/splits/`, `scaler.joblib`, `label_encoder.joblib`, SMOTE diagnostic |
-| 07 | `07_baseline_models.ipynb` | 22 untuned models (11 × 2 tasks), F1 bars, confusion grids, ROC/PR overlays, train-time Pareto |
+| 07 | `07_baseline_models.ipynb` | 24 untuned models (12 × 2 tasks, including XGBoost), F1 bars, confusion grids, ROC/PR overlays, train-time Pareto |
 | 08 | `08_hyperparameter_tuning.ipynb` | 10 tuned models, before/after F1, validation + learning curves |
 | 09 | `09_model_comparison_and_evaluation.ipynb` | master results, McNemar tests, calibration, permutation importance, **`final_pipeline.joblib`** |
 | 10 | `10_final_report_and_conclusions.ipynb` | narrative read-out (no retraining) |

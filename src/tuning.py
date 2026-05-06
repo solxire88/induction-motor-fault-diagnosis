@@ -71,6 +71,13 @@ PARAM_GRIDS: dict[str, dict[str, Iterable[Any]]] = {
     "GaussianNB": {
         "var_smoothing": [1e-11, 1e-10, 1e-9, 1e-8, 1e-7],
     },
+    "XGBoost": {
+        "n_estimators": [200, 400],
+        "learning_rate": [0.05, 0.1],
+        "max_depth": [4, 6, 8],
+        "subsample": [0.8, 1.0],
+        "colsample_bytree": [0.8, 1.0],
+    },
 }
 
 

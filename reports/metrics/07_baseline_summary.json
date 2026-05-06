@@ -11,7 +11,7 @@
     "best_accuracy": 0.7843822843822844,
     "best_balanced_accuracy": 0.798611111111111
   },
-  "n_models": 11,
+  "n_models": 12,
   "n_features": 117,
   "n_train": 10098,
   "n_test": 2574

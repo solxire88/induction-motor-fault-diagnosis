@@ -1,4 +1,7 @@
 # Data and models — large binaries, kept out of git
+data/*
+data/raw/motor_dataset.parquet
+data/
 data/raw/*.parquet
 data/raw/_legacy/*
 data/interim/*.parquet
@@ -9,6 +12,8 @@ data/features/splits/*.joblib
 !**/.gitkeep
 
 models/**/*.joblib
+models/*
+models
 !models/**/.gitkeep
 
 
